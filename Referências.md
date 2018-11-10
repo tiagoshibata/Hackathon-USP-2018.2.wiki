@@ -5,3 +5,5 @@
 * http://usp.br/df2/
 * http://usp.br/drh/
 * https://uspdigital.usp.br/anuario/AnuarioControle
+* [Lousa de tópicos](https://photos.app.goo.gl/3i2esndAokTxeNCc7)
+* [Cronograma](https://photos.app.goo.gl/BrW4m1U9s6VV1r1A6)
